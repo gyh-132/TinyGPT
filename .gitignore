@@ -1,0 +1,37 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+# 深度学习数据与模型（除非使用 Git LFS）
+data/
+*.pth
+*.h5
+*.pt
+*.onnx
+*.pb
+checkpoints/
+logs/
+
+# 环境变量（含 API 密钥）
+.env
+*.env
+
+# 其他大文件
+*.zip
+*.tar.gz
+*.mp4
